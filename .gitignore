@@ -1,0 +1,9 @@
+# Configuración local (contiene la ruta de tu carpeta de libros)
+config.json
+# Nunca subas libros ni su texto: tienen derechos de autor
+*.pdf
+_BIBLIOTECA/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
